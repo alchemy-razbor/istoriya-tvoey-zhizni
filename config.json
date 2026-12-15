@@ -1,0 +1,1439 @@
+{
+  "bookId": "istoriya-tvoey-zhizni",
+  "bookTitle": "История твоей жизни",
+  "bookAuthor": "Тед Чан",
+  "totalDurationSec": 2121.05,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Вступление. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 220.21,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Ожидание первого контакта"
+        },
+        {
+          "time": 6.34,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Тревожные совещания и камеры"
+        },
+        {
+          "time": 12.58,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Книга пробирается внутрь сознания"
+        },
+        {
+          "time": 21.02,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Вопрос, от которого не отвести взгляд"
+        },
+        {
+          "time": 24.02,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Точность формулировок автора"
+        },
+        {
+          "time": 33.84,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Предельная точность письма"
+        },
+        {
+          "time": 45.22,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Современная классика 1998 года"
+        },
+        {
+          "time": 61.14,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Глубокая трещина между фильмом и книгой"
+        },
+        {
+          "time": 77.34,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Две разные точки рождения повести"
+        },
+        {
+          "time": 84.96,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Луч света и принцип наименьшего времени"
+        },
+        {
+          "time": 98.12,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Вторая точка — столкновение с неизбежным"
+        },
+        {
+          "time": 107.2,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Сухая формула и живая боль"
+        },
+        {
+          "time": 114.58,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Реплика ведущего: скрытая тревожная идея"
+        },
+        {
+          "time": 123.98,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Дар, спящий в каждом человеке"
+        },
+        {
+          "time": 133.12,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Доступное усилие ума"
+        },
+        {
+          "time": 137.96,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Привычный договор фантастики"
+        },
+        {
+          "time": 149.52,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Страх государств и поиск секретов"
+        },
+        {
+          "time": 153.64,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Луиза просто учит письменность"
+        },
+        {
+          "time": 159.6,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Перестройка мышления и восприятия"
+        },
+        {
+          "time": 166.12,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Первая линия — живой юмор и работа с"
+        },
+        {
+          "time": 173.96,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Волны радости: взросление дочери"
+        },
+        {
+          "time": 178.24,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Тихая подушка горя через всю книгу"
+        },
+        {
+          "time": 183.1,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Одиночество знающей каждую реплику"
+        },
+        {
+          "time": 192.14,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Впереди семь разделов"
+        },
+        {
+          "time": 197.82,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Вопросы уже не к героям, а к нам"
+        },
+        {
+          "time": 203.12,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Под капот самой повести"
+        },
+        {
+          "time": 212.46,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Тот же механизм в русском рассказе"
+        },
+        {
+          "time": 219.16,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Начинаем"
+        }
+      ],
+      "questions": [],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Ночь на патио и зов из-за зеркал",
+      "shortTitle": "Ночь на патио и зов из-за зеркал",
+      "duration": 321.35,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Полночь на патио дома на Эллис-авеню"
+        },
+        {
+          "time": 10.3,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Луиза и Гэри после спектакля"
+        },
+        {
+          "time": 19.8,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Медленный танец под полной луной"
+        },
+        {
+          "time": 30.3,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Мысленное обращение в будущее"
+        },
+        {
+          "time": 45.56,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Главный вопрос их жизни"
+        },
+        {
+          "time": 53.5,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Спокойная страшная оговорка"
+        },
+        {
+          "time": 58.88,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Шанса рассказать эту историю не будет"
+        },
+        {
+          "time": 69.26,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Вспышка: ссора из-за пылесоса"
+        },
+        {
+          "time": 76.78,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Оба дома займут чужие люди"
+        },
+        {
+          "time": 82.98,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Развод и расходящиеся пути"
+        },
+        {
+          "time": 89.56,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Резкий скачок вперёд"
+        },
+        {
+          "time": 97.14,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Звонок из горноспасательной службы"
+        },
+        {
+          "time": 104.24,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Звонок бывшему мужу"
+        },
+        {
+          "time": 112.9,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Долгая молчаливая дорога в машине"
+        },
+        {
+          "time": 115.66,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Холодный морг"
+        },
+        {
+          "time": 122.56,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Опознание под белой простынёй"
+        },
+        {
+          "time": 134.0,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Ей в этот день 25 лет"
+        },
+        {
+          "time": 136.84,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Реплика ведущего: зачем главный спойлер в начале?"
+        },
+        {
+          "time": 150.34,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Круг № 1: сшивка начала и конца"
+        },
+        {
+          "time": 158.46,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Отмотка назад: корабли на орбите"
+        },
+        {
+          "time": 168.38,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Сто двенадцать зеркал на лугах"
+        },
+        {
+          "time": 178.76,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Бетонные барьеры и огромный шатёр"
+        },
+        {
+          "time": 186.52,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Визит полковника Вебера и Гэри"
+        },
+        {
+          "time": 194.52,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Аудиозапись клокочущего голоса"
+        },
+        {
+          "time": 203.64,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Гэри закатывает глаза"
+        },
+        {
+          "time": 208.38,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Первый вход в шатёр"
+        },
+        {
+          "time": 213.8,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Тёмная плита становится прозрачной"
+        },
+        {
+          "time": 217.98,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Явление гептапода в тумане"
+        },
+        {
+          "time": 228.6,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Нереальная тишина без запаха"
+        },
+        {
+          "time": 236.76,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Недели вопроса «зачем вы прилетели?»"
+        },
+        {
+          "time": 241.72,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Ответ один: «видеть, наблюдать»"
+        },
+        {
+          "time": 251.2,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Выступление Хосснера по видеосвязи"
+        },
+        {
+          "time": 263.02,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Попытка выстроить торг"
+        },
+        {
+          "time": 279.3,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Выключенный микрофон и смех Луизы"
+        },
+        {
+          "time": 286.26,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Странный обмен дарами"
+        },
+        {
+          "time": 298.0,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Нельзя намекнуть, что хочешь получить"
+        },
+        {
+          "time": 301.36,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Реплика ведущего: почему люди ищут выгоду?"
+        },
+        {
+          "time": 308.62,
+          "src": "media/slides/ch01_038.webp",
+          "title": "Страх перед тем, кому от нас ничего не"
+        },
+        {
+          "time": 317.02,
+          "src": "media/slides/ch01_039.webp",
+          "title": "Переход к Кругу № 2"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch01_0",
+          "shortsCode": "Круг 1",
+          "time": 137.04,
+          "question": "Почему автор начинает повесть о пришельцах с ночи зачатия и сразу отдаёт главный спойлер — смерть дочери?",
+          "anchor": "Давайте остановимся прямо здесь. Автор пишет фантастическую повесть о контакте...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_ch01_1",
+          "shortsCode": "Круг 2",
+          "time": 301.56,
+          "question": "Зачем прилетели существа, которым чужда выгода, и почему люди всё равно пытаются с ними торговать?",
+          "anchor": "Почему военные и дипломаты так упорно ищут у пришельцев выгоду...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Узоры Гептапода Б и луч света",
+      "shortTitle": "Узоры Гептапода Б и луч света",
+      "duration": 265.16,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Остроумная лёгкость в шатре"
+        },
+        {
+          "time": 7.72,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Хлопушка и Малинка за зеркалом"
+        },
+        {
+          "time": 16.3,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Пантомима Гэри: шагает и прыгает"
+        },
+        {
+          "time": 30.58,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Сцена с яблоком перед зеркалом"
+        },
+        {
+          "time": 38.88,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Первое большое открытие"
+        },
+        {
+          "time": 46.58,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Единый двумерный тушевой узор"
+        },
+        {
+          "time": 59.38,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Узор без начала и конца"
+        },
+        {
+          "time": 68.54,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Луиза догоняет Гэри у трейлеров"
+        },
+        {
+          "time": 72.8,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Семасиография на меловой доске"
+        },
+        {
+          "time": 88.18,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Гептапод А и Гептапод Б"
+        },
+        {
+          "time": 98.4,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Ошеломляющая деталь на видеоконференции"
+        },
+        {
+          "time": 108.78,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Первый штрих уже знает последний"
+        },
+        {
+          "time": 115.36,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Вся конструкция целиком в голове"
+        },
+        {
+          "time": 120.44,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Ежедневные тренировки Луизы"
+        },
+        {
+          "time": 124.34,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Гэри с виноватой улыбкой сдаётся"
+        },
+        {
+          "time": 136.18,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Реплика ведущего: почему ключ — именно письменность?"
+        },
+        {
+          "time": 142.9,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Круг № 3: что спасла неспособность Гэри?"
+        },
+        {
+          "time": 151.28,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Физики долго топчутся на месте"
+        },
+        {
+          "time": 155.96,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Нет отклика на скорость и ускорение"
+        },
+        {
+          "time": 161.16,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Сияющий Гэри влетает в кабинет"
+        },
+        {
+          "time": 170.8,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Ужин в маленьком китайском ресторанчике"
+        },
+        {
+          "time": 177.94,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Рисунок луча света на салфетке"
+        },
+        {
+          "time": 184.34,
+          "src": "media/slides/ch02_023.webp",
+          "title": "Школьное объяснение: причина и следствие"
+        },
+        {
+          "time": 192.4,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Принцип наименьшего времени"
+        },
+        {
+          "time": 199.46,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Луч должен знать конечный пункт заранее"
+        },
+        {
+          "time": 211.4,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Спор физиков с XVII века"
+        },
+        {
+          "time": 222.32,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Двусмысленная фраза Вселенной"
+        },
+        {
+          "time": 229.7,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Последовательное сознание людей"
+        },
+        {
+          "time": 235.94,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Одновременное сознание гептаподов"
+        },
+        {
+          "time": 245.68,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Реплика ведущего: зачем эта физико-математическая перегрузка?"
+        },
+        {
+          "time": 255.48,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Взлом сознания самого читателя"
+        },
+        {
+          "time": 261.82,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Переход к Кругу № 4"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_ch02_0",
+          "shortsCode": "Круг 3",
+          "time": 136.38,
+          "question": "Почему ключ к другому миру оказывается не в физике и не в технологиях, а в письменности?",
+          "anchor": "Почему именно письменность, а не приборы, не технологии и не устная речь...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c04_ch02_1",
+          "shortsCode": "Круг 4",
+          "time": 245.88,
+          "question": "Зачем в повести принцип Ферма и научная «перегрузка» — объяснить мир или взломать сознание?",
+          "anchor": "Физики в отзывах нередко упрекают автора в том, что он мистифицирует...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Переключатель внутри головы и Книга веков",
+      "shortTitle": "Переключатель внутри головы и Книга веков",
+      "duration": 294.85,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Никакого фантастического прибора"
+        },
+        {
+          "time": 5.24,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Гептаподы не проводят опытов"
+        },
+        {
+          "time": 12.38,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Будничные тренировки мелом на доске"
+        },
+        {
+          "time": 21.84,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Коллега Бергхарт на другой базе"
+        },
+        {
+          "time": 28.12,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Перемена во внутреннем голосе"
+        },
+        {
+          "time": 34.8,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Транс и графические узоры мыслей"
+        },
+        {
+          "time": 45.36,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Меняется сама память"
+        },
+        {
+          "time": 51.16,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Глыбы будущего на пять десятилетий вперёд"
+        },
+        {
+          "time": 59.16,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Реплика ведущего: дар через обычную учёбу"
+        },
+        {
+          "time": 73.36,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Круг № 5: встроенный переключатель в мозгу"
+        },
+        {
+          "time": 84.9,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Мысленный эксперимент: Книга веков"
+        },
+        {
+          "time": 96.8,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Гигантская хроника прошлого и будущего"
+        },
+        {
+          "time": 104.3,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Страница о ставке на скаковую лошадь"
+        },
+        {
+          "time": 114.8,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Упрямый отказ и философский тупик"
+        },
+        {
+          "time": 124.86,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Знание будущего и свобода воли несовместимы?"
+        },
+        {
+          "time": 136.8,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Луиза переворачивает логику"
+        },
+        {
+          "time": 146.22,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Острое чувство безотлагательности"
+        },
+        {
+          "time": 155.8,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Суровое правило молчания"
+        },
+        {
+          "time": 169.76,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Реплика ведущего: свобода воли или клетка?"
+        },
+        {
+          "time": 182.1,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Круг № 6: парадокс Книги веков"
+        },
+        {
+          "time": 190.84,
+          "src": "media/slides/ch03_021.webp",
+          "title": "После работы: поход в магазин с Гэри"
+        },
+        {
+          "time": 204.8,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Отдел кухонной утвари"
+        },
+        {
+          "time": 217.34,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Взгляд замирает на деревянной салатнице"
+        },
+        {
+          "time": 221.8,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Воспоминание будущего: трёхлетняя дочь на кухне"
+        },
+        {
+          "time": 229.8,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Падение салатницы — не успеет поймать"
+        },
+        {
+          "time": 237.3,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Часы в приёмном покое"
+        },
+        {
+          "time": 251.58,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Луиза снимает салатницу с полки"
+        },
+        {
+          "time": 258.98,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Неотложный инстинкт, а не принуждение"
+        },
+        {
+          "time": 269.3,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Одобрительный кивок Гэри и очередь к кассе"
+        },
+        {
+          "time": 278.44,
+          "src": "media/slides/ch03_030.webp",
+          "title": "Реплика ведущего: вещь, которая поранит ребёнка"
+        },
+        {
+          "time": 286.12,
+          "src": "media/slides/ch03_031.webp",
+          "title": "Круг № 7: проверка теории бытовым поступком"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c05_ch03_0",
+          "shortsCode": "Круг 5",
+          "time": 59.36,
+          "question": "Почему дар видеть будущее открывается через обычную учёбу, а не через чудо, облучение или мутацию?",
+          "anchor": "Остановитесь и почувствуйте, что именно здесь произошло. Дар видеть будущее...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c06_ch03_1",
+          "shortsCode": "Круг 6",
+          "time": 169.96,
+          "question": "Книга веков и свобода воли: можно ли остаться свободным, если ты точно знаешь следующий шаг?",
+          "anchor": "Если знание будущего делает твоё желание и неизбежность неразличимыми...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c07_ch03_2",
+          "shortsCode": "Круг 7",
+          "time": 275.44,
+          "question": "Зачем Луиза покупает деревянную салатницу, зная, что та расшибёт дочери лоб?",
+          "anchor": "Как вы внутренне реагируете в ту секунду, когда мать спокойно кладёт...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Спектакль без горения и живая дочь",
+      "shortTitle": "Спектакль без горения и живая дочь",
+      "duration": 308.77,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Кабинет полковника Вебера с кондиционером"
+        },
+        {
+          "time": 8.4,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Вопросы полковника о технологиях"
+        },
+        {
+          "time": 15.96,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Внезапное ощущение спектакля"
+        },
+        {
+          "time": 19.74,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Перформатив и спектакль"
+        },
+        {
+          "time": 30.08,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Вебер импровизирует, Луиза отрепетировала"
+        },
+        {
+          "time": 43.8,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Поворот к Гэри точно по сигналу"
+        },
+        {
+          "time": 48.88,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Столбик пепла позади уголька настоящего"
+        },
+        {
+          "time": 60.42,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Пепел памяти впереди и позади"
+        },
+        {
+          "time": 67.36,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Реплика ведущего: марионетка в собственном спектакле?"
+        },
+        {
+          "time": 80.74,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Круг № 8: кто по-настоящему жив?"
+        },
+        {
+          "time": 89.2,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Вспыхивает совсем другой человек — дочь"
+        },
+        {
+          "time": 102.34,
+          "src": "media/slides/ch04_012.webp",
+          "title": "12 лет: битва за пылесос"
+        },
+        {
+          "time": 112.14,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Невозмутимая шутка Луизы про ковры"
+        },
+        {
+          "time": 121.82,
+          "src": "media/slides/ch04_014.webp",
+          "title": "13 лет: парковка у торгового центра"
+        },
+        {
+          "time": 132.86,
+          "src": "media/slides/ch04_015.webp",
+          "title": "15 лет: возмущённый рассказ на диване"
+        },
+        {
+          "time": 149.64,
+          "src": "media/slides/ch04_016.webp",
+          "title": "16 лет: шифр с Рокси при Нельсоне"
+        },
+        {
+          "time": 158.26,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Повторяющийся кошмар на скале"
+        },
+        {
+          "time": 170.72,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Крошится камень — оцепенение во сне"
+        },
+        {
+          "time": 181.68,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Мгновенный переброс кошмара в морг"
+        },
+        {
+          "time": 188.36,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Крутая винтовая лестница"
+        },
+        {
+          "time": 193.68,
+          "src": "media/slides/ch04_021.webp",
+          "title": "«Сама справлюсь!» — движущаяся мишень"
+        },
+        {
+          "time": 206.1,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Реплика ведущего: живая дочь и застывшая мать"
+        },
+        {
+          "time": 218.26,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Круг № 9: почему незнание делает живым?"
+        },
+        {
+          "time": 225.62,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Невидимая стена между Луизой и Гэри"
+        },
+        {
+          "time": 234.92,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Влюблённость и тёплое начало"
+        },
+        {
+          "time": 239.8,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Танец под луной и тень распада"
+        },
+        {
+          "time": 247.48,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Упрёк дочери после развода"
+        },
+        {
+          "time": 257.2,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Правило молчания: те, кто читал Книгу веков"
+        },
+        {
+          "time": 268.68,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Знание, которое она несла в полном молчании"
+        },
+        {
+          "time": 275.84,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Сравнение: знать обрывки или знать всё целиком"
+        },
+        {
+          "time": 288.58,
+          "src": "media/slides/ch04_031.webp",
+          "title": "Обречённость на одиночество"
+        },
+        {
+          "time": 293.84,
+          "src": "media/slides/ch04_032.webp",
+          "title": "Реплика ведущего: можно ли строить семью, зная финал?"
+        },
+        {
+          "time": 305.34,
+          "src": "media/slides/ch04_033.webp",
+          "title": "Переход к Кругу № 10"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c08_ch04_0",
+          "shortsCode": "Круг 8",
+          "time": 67.56,
+          "question": "Спектакль без импровизации: если все реплики известны заранее, не превращается ли человек в марионетку?",
+          "anchor": "Вслушайтесь в эти слова: пепел памяти впереди и позади, а настоящего горения нет.",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c09_ch04_1",
+          "shortsCode": "Круг 9",
+          "time": 206.3,
+          "question": "Почему дочь, которой суждено умереть в 25 лет, кажется живой, а её мать — мёртвой при жизни?",
+          "anchor": "Посмотрите на этот поразительный парадокс: дочь, которой суждено умереть молодой...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c10_ch04_2",
+          "shortsCode": "Круг 10",
+          "time": 294.04,
+          "question": "Почему Гэри уходит к другой: можно ли построить семью с человеком, который знает будущее?",
+          "anchor": "Почему тёплый, живой брак распадается, и вообще — возможно ли строить семью...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Сказка про Златовласку, роддом и финальное «Да»",
+      "shortTitle": "Сказка про Златовласку, роддом и финальное «Да»",
+      "duration": 341.01,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Восьмой, последний обмен дарами"
+        },
+        {
+          "time": 9.12,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Гаснет экран гептаподов"
+        },
+        {
+          "time": 15.52,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Все 112 зеркал становятся инертным стеклом"
+        },
+        {
+          "time": 23.44,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Корабли покидают орбиту"
+        },
+        {
+          "time": 25.62,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Последний дар — дубликат исследования"
+        },
+        {
+          "time": 36.36,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Человечество так и не узнало «зачем»"
+        },
+        {
+          "time": 41.62,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Язык записан, лингвисты продолжают практику"
+        },
+        {
+          "time": 53.04,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Собственную дочь Луиза этому языку не учит"
+        },
+        {
+          "time": 60.38,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Обычная жизнь в линейном времени"
+        },
+        {
+          "time": 70.78,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Реплика ведущего: отрыв от близких"
+        },
+        {
+          "time": 84.7,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Круг № 11: имеет ли право передавать дар?"
+        },
+        {
+          "time": 98.04,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Крошечная домашняя сцена на диване"
+        },
+        {
+          "time": 114.2,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Книжка со сказкой, читанная сто раз"
+        },
+        {
+          "time": 123.46,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Луиза шалит про брюссельскую капусту и шпинат"
+        },
+        {
+          "time": 133.42,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Ладошка на странице: читай как положено!"
+        },
+        {
+          "time": 139.32,
+          "src": "media/slides/ch05_016.webp",
+          "title": "«Зачем читать, если ты знаешь конец?»"
+        },
+        {
+          "time": 149.18,
+          "src": "media/slides/ch05_017.webp",
+          "title": "«Потому что я хочу её послушать»"
+        },
+        {
+          "time": 160.32,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Реплика ведущего: работает ли сравнение при реальной утрате?"
+        },
+        {
+          "time": 174.0,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Первый день после родов в роддоме"
+        },
+        {
+          "time": 186.52,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Крошечная малышка в белой пелёнке"
+        },
+        {
+          "time": 196.12,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Знакомое движение ножек"
+        },
+        {
+          "time": 212.16,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Ликующая уверенность матери"
+        },
+        {
+          "time": 220.52,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Склейка роддома и морга: «Да, это она. Она"
+        },
+        {
+          "time": 231.98,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Реплика ведущего: Круг № 13 — радость и"
+        },
+        {
+          "time": 249.6,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Круг замыкается: снова патио под луной"
+        },
+        {
+          "time": 257.4,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Всё, что останется — язык"
+        },
+        {
+          "time": 273.36,
+          "src": "media/slides/ch05_027.webp",
+          "title": "К какому экстремуму она идёт?"
+        },
+        {
+          "time": 290.74,
+          "src": "media/slides/ch05_028.webp",
+          "title": "«Хочешь завести ребёнка?» — «Да»"
+        },
+        {
+          "time": 299.42,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Держась за руки, уходят в тёплый дом"
+        },
+        {
+          "time": 304.28,
+          "src": "media/slides/ch05_030.webp",
+          "title": "Реплика ведущего: согласие на жизнь или капитуляция?"
+        },
+        {
+          "time": 320.9,
+          "src": "media/slides/ch05_031.webp",
+          "title": "Круги № 14 и № 15: мы на"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c11_ch05_0",
+          "shortsCode": "Круг 11",
+          "time": 70.98,
+          "question": "Имеет ли право человек, открывший в себе «дар», учить ему других — или это отнимает у них человеческую жизнь?",
+          "anchor": "Здесь встаёт один из самых жёстких вопросов повести...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c12_ch05_1",
+          "shortsCode": "Круг 12",
+          "time": 155.94,
+          "question": "Если ты уже знаешь, чем кончится сказка, зачем просить прочитать её вслух?",
+          "anchor": "Эта реплика ребёнка бьёт сильнее всех формул Ферма.",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c13_ch05_2",
+          "shortsCode": "Круг 13",
+          "time": 232.18,
+          "question": "«Да, это она. Она моя»: почему одна и та же фраза звучит в роддоме и в морге?",
+          "anchor": "Одна и та же фраза звучит в роддоме и в морге.",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_ch05_3",
+          "shortsCode": "Круг 14",
+          "time": 304.48,
+          "question": "Нужно ли вообще жить такую жизнь и говорить «Да», если всё заранее известно и ничего нельзя изменить?",
+          "anchor": "Финальное «да» Луизы — это высшее согласие на жизнь или капитуляция...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c15_ch05_4",
+          "shortsCode": "Круг 15",
+          "time": 331.52,
+          "question": "Практика: как проверить свою «оптику времени» в обычной жизни?",
+          "anchor": "А три конкретных упражнения, чтобы проверить собственную оптику времени...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. После книги: как текст взламывает подсознание",
+      "shortTitle": "После книги: как текст взламывает подсознание",
+      "duration": 369.7,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Повесть закрыта, тревожное послевкусие"
+        },
+        {
+          "time": 4.86,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Ни одного выстрела, никакой враждебности"
+        },
+        {
+          "time": 13.22,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Заглянем под капот самого текста"
+        },
+        {
+          "time": 24.88,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Первая причина: граница проходит внутри мозга"
+        },
+        {
+          "time": 43.44,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Когнитивная психология: язык перестраивает мышление"
+        },
+        {
+          "time": 61.48,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Реплика ведущего: Круг № 16 — страх перестать"
+        },
+        {
+          "time": 78.64,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Второй секрет: подушка горя"
+        },
+        {
+          "time": 92.4,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Волны живого остроумного юмора"
+        },
+        {
+          "time": 101.8,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Перепалки с дочерью и семейный смех"
+        },
+        {
+          "time": 108.4,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Радость и печаль переживаются одновременно"
+        },
+        {
+          "time": 124.14,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Смешные мелочи делают утрату вдвое больнее"
+        },
+        {
+          "time": 128.16,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Реплика ведущего: Круг № 17 — зачем трагедии"
+        },
+        {
+          "time": 144.48,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Третий элемент механизма — сама наука"
+        },
+        {
+          "time": 155.46,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Теория транспортации в нарратив"
+        },
+        {
+          "time": 169.54,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Разум решает задачу — боль проходит без преград"
+        },
+        {
+          "time": 185.02,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Реплика ведущего: Круг № 18 — тонкая грань"
+        },
+        {
+          "time": 200.88,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Самый мощный рычаг — в самой грамматике"
+        },
+        {
+          "time": 209.94,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Короткий русский рассказ «Ты и я»"
+        },
+        {
+          "time": 217.04,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Обращение на «ты» в будущем времени"
+        },
+        {
+          "time": 227.76,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Жизнь и утрата встык без передышки"
+        },
+        {
+          "time": 247.98,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Когнитивная нарратология: пророческое «ты будешь»"
+        },
+        {
+          "time": 269.22,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Живая женщина в позиции мёртвого наблюдателя"
+        },
+        {
+          "time": 287.42,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Реплика ведущего: Круг № 19 — безоружность перед"
+        },
+        {
+          "time": 301.02,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Контрольный опыт: экранизация 2016 года"
+        },
+        {
+          "time": 311.18,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Четыре радикальных изменения в кино"
+        },
+        {
+          "time": 320.02,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Имя-палиндром и замена гибели на болезнь"
+        },
+        {
+          "time": 329.8,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Деловая цель и спасение мира"
+        },
+        {
+          "time": 341.62,
+          "src": "media/slides/ch06_028.webp",
+          "title": "Цена оправдания страдания пользой"
+        },
+        {
+          "time": 352.44,
+          "src": "media/slides/ch06_029.webp",
+          "title": "Реплика ведущего: Круг № 20 — какая версия"
+        },
+        {
+          "time": 365.12,
+          "src": "media/slides/ch06_030.webp",
+          "title": "Финал: переход к Кругу № 20"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c16_ch06_0",
+          "shortsCode": "Круг 16",
+          "time": 61.68,
+          "question": "Почему повесть пугает не в момент прилёта пришельцев, а когда её закрываешь?",
+          "anchor": "Почему мысль о том, что другой способ мышления способен сделать нас...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch06_1",
+          "shortsCode": "Круг 17",
+          "time": 128.36,
+          "question": "Зачем в трагической повести столько тонкого юмора — и как работает связка «подушка горя + волны радости»?",
+          "anchor": "Зачем трагической повести столько тонкого юмора — и почему в собственной памяти...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_ch06_2",
+          "shortsCode": "Круг 18",
+          "time": 185.22,
+          "question": "Как лингвистика, физика и математика отключают защиту читателя?",
+          "anchor": "Как именно «сухая наука» отключает эмоциональную броню читателя...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c19_ch06_3",
+          "shortsCode": "Круг 19",
+          "time": 287.62,
+          "question": "«Ты будешь…»: что общего у Теда Чана и рассказа Ирины Денежкиной «Ты и я»?",
+          "anchor": "Что делает формулу «ты будешь» из уст того, кто уже вне времени...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c20_ch06_4",
+          "shortsCode": "Круг 20",
+          "time": 352.64,
+          "question": "Почему фильм «Прибытие» (2016) побоялся оставить повесть такой, какая она есть?",
+          "anchor": "Почему талантливая экранизация побоялась оставить дар Луизы бесполезным...",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}

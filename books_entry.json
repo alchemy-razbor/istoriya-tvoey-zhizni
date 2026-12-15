@@ -1,0 +1,12 @@
+{
+  "id": "istoriya-tvoey-zhizni",
+  "title": "История твоей жизни",
+  "author": "Тед Чан, 1998",
+  "description": "Интерактивный видеопересказ и разбор повести Теда Чана «История твоей жизни»: 7 разделов, 20 кругов вопросов и 224 акварельные иллюстрации.",
+  "cover": "https://alchemy-razbor.github.io/istoriya-tvoey-zhizni/og-cover.jpg",
+  "baseUrl": "https://alchemy-razbor.github.io/istoriya-tvoey-zhizni",
+  "chaptersCount": 7,
+  "shortsCount": 0,
+  "durationText": "35 мин",
+  "ready": true
+}
