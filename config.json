@@ -368,10 +368,63 @@
           "time": 137.04,
           "question": "Почему автор начинает повесть о пришельцах с ночи зачатия и сразу отдаёт главный спойлер — смерть дочери?",
           "anchor": "Давайте остановимся прямо здесь. Автор пишет фантастическую повесть о контакте...",
-          "shortSrc": "media/shorts/circle_01.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 122.25,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c01/s01.webp",
+                "depth": "media/short_decks/c01/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.04,
+                "src": "media/short_decks/c01/s02.webp",
+                "depth": "media/short_decks/c01/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.07,
+                "src": "media/short_decks/c01/s03.webp",
+                "depth": "media/short_decks/c01/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.11,
+                "src": "media/short_decks/c01/s04.webp",
+                "depth": "media/short_decks/c01/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.14,
+                "src": "media/short_decks/c01/s05.webp",
+                "depth": "media/short_decks/c01/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.18,
+                "src": "media/short_decks/c01/s06.webp",
+                "depth": "media/short_decks/c01/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.21,
+                "src": "media/short_decks/c01/s07.webp",
+                "depth": "media/short_decks/c01/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c02_ch01_1",
@@ -379,10 +432,63 @@
           "time": 301.56,
           "question": "Зачем прилетели существа, которым чужда выгода, и почему люди всё равно пытаются с ними торговать?",
           "anchor": "Почему военные и дипломаты так упорно ищут у пришельцев выгоду...",
-          "shortSrc": "media/shorts/circle_02.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 115.96,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c02/s01.webp",
+                "depth": "media/short_decks/c02/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 25.14,
+                "src": "media/short_decks/c02/s02.webp",
+                "depth": "media/short_decks/c02/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.27,
+                "src": "media/short_decks/c02/s03.webp",
+                "depth": "media/short_decks/c02/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 55.41,
+                "src": "media/short_decks/c02/s04.webp",
+                "depth": "media/short_decks/c02/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 70.55,
+                "src": "media/short_decks/c02/s05.webp",
+                "depth": "media/short_decks/c02/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.69,
+                "src": "media/short_decks/c02/s06.webp",
+                "depth": "media/short_decks/c02/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 100.82,
+                "src": "media/short_decks/c02/s07.webp",
+                "depth": "media/short_decks/c02/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -563,10 +669,69 @@
           "time": 136.38,
           "question": "Почему ключ к другому миру оказывается не в физике и не в технологиях, а в письменности?",
           "anchor": "Почему именно письменность, а не приборы, не технологии и не устная речь...",
-          "shortSrc": "media/shorts/circle_03.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 124.85,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c03/s01.webp",
+                "depth": "media/short_decks/c03/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.36,
+                "src": "media/short_decks/c03/s02.webp",
+                "depth": "media/short_decks/c03/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.71,
+                "src": "media/short_decks/c03/s03.webp",
+                "depth": "media/short_decks/c03/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.07,
+                "src": "media/short_decks/c03/s04.webp",
+                "depth": "media/short_decks/c03/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.42,
+                "src": "media/short_decks/c03/s05.webp",
+                "depth": "media/short_decks/c03/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.78,
+                "src": "media/short_decks/c03/s06.webp",
+                "depth": "media/short_decks/c03/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 96.14,
+                "src": "media/short_decks/c03/s07.webp",
+                "depth": "media/short_decks/c03/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 110.49,
+                "src": "media/short_decks/c03/s08.webp",
+                "depth": "media/short_decks/c03/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c04_ch02_1",
@@ -574,10 +739,81 @@
           "time": 245.88,
           "question": "Зачем в повести принцип Ферма и научная «перегрузка» — объяснить мир или взломать сознание?",
           "anchor": "Физики в отзывах нередко упрекают автора в том, что он мистифицирует...",
-          "shortSrc": "media/shorts/circle_04.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 111.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c04/s01.webp",
+                "depth": "media/short_decks/c04/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 20.2,
+                "src": "media/short_decks/c04/s02.webp",
+                "depth": "media/short_decks/c04/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 30.39,
+                "src": "media/short_decks/c04/s03.webp",
+                "depth": "media/short_decks/c04/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 40.59,
+                "src": "media/short_decks/c04/s04.webp",
+                "depth": "media/short_decks/c04/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.79,
+                "src": "media/short_decks/c04/s05.webp",
+                "depth": "media/short_decks/c04/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.98,
+                "src": "media/short_decks/c04/s06.webp",
+                "depth": "media/short_decks/c04/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 71.18,
+                "src": "media/short_decks/c04/s07.webp",
+                "depth": "media/short_decks/c04/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.38,
+                "src": "media/short_decks/c04/s08.webp",
+                "depth": "media/short_decks/c04/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.58,
+                "src": "media/short_decks/c04/s09.webp",
+                "depth": "media/short_decks/c04/s09_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.77,
+                "src": "media/short_decks/c04/s10.webp",
+                "depth": "media/short_decks/c04/s10_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -753,10 +989,75 @@
           "time": 59.36,
           "question": "Почему дар видеть будущее открывается через обычную учёбу, а не через чудо, облучение или мутацию?",
           "anchor": "Остановитесь и почувствуйте, что именно здесь произошло. Дар видеть будущее...",
-          "shortSrc": "media/shorts/circle_05.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 123.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c05/s01.webp",
+                "depth": "media/short_decks/c05/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.6,
+                "src": "media/short_decks/c05/s02.webp",
+                "depth": "media/short_decks/c05/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.19,
+                "src": "media/short_decks/c05/s03.webp",
+                "depth": "media/short_decks/c05/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 47.79,
+                "src": "media/short_decks/c05/s04.webp",
+                "depth": "media/short_decks/c05/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.39,
+                "src": "media/short_decks/c05/s05.webp",
+                "depth": "media/short_decks/c05/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 72.98,
+                "src": "media/short_decks/c05/s06.webp",
+                "depth": "media/short_decks/c05/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 85.58,
+                "src": "media/short_decks/c05/s07.webp",
+                "depth": "media/short_decks/c05/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 98.18,
+                "src": "media/short_decks/c05/s08.webp",
+                "depth": "media/short_decks/c05/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 110.77,
+                "src": "media/short_decks/c05/s09.webp",
+                "depth": "media/short_decks/c05/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c06_ch03_1",
@@ -764,10 +1065,75 @@
           "time": 169.96,
           "question": "Книга веков и свобода воли: можно ли остаться свободным, если ты точно знаешь следующий шаг?",
           "anchor": "Если знание будущего делает твоё желание и неизбежность неразличимыми...",
-          "shortSrc": "media/shorts/circle_06.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 117.73,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c06/s01.webp",
+                "depth": "media/short_decks/c06/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.97,
+                "src": "media/short_decks/c06/s02.webp",
+                "depth": "media/short_decks/c06/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.94,
+                "src": "media/short_decks/c06/s03.webp",
+                "depth": "media/short_decks/c06/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.91,
+                "src": "media/short_decks/c06/s04.webp",
+                "depth": "media/short_decks/c06/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 57.88,
+                "src": "media/short_decks/c06/s05.webp",
+                "depth": "media/short_decks/c06/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 69.85,
+                "src": "media/short_decks/c06/s06.webp",
+                "depth": "media/short_decks/c06/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.82,
+                "src": "media/short_decks/c06/s07.webp",
+                "depth": "media/short_decks/c06/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 93.79,
+                "src": "media/short_decks/c06/s08.webp",
+                "depth": "media/short_decks/c06/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.76,
+                "src": "media/short_decks/c06/s09.webp",
+                "depth": "media/short_decks/c06/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c07_ch03_2",
@@ -775,10 +1141,69 @@
           "time": 275.44,
           "question": "Зачем Луиза покупает деревянную салатницу, зная, что та расшибёт дочери лоб?",
           "anchor": "Как вы внутренне реагируете в ту секунду, когда мать спокойно кладёт...",
-          "shortSrc": "media/shorts/circle_07.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 118.98,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c07/s01.webp",
+                "depth": "media/short_decks/c07/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.62,
+                "src": "media/short_decks/c07/s02.webp",
+                "depth": "media/short_decks/c07/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.25,
+                "src": "media/short_decks/c07/s03.webp",
+                "depth": "media/short_decks/c07/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 50.87,
+                "src": "media/short_decks/c07/s04.webp",
+                "depth": "media/short_decks/c07/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.49,
+                "src": "media/short_decks/c07/s05.webp",
+                "depth": "media/short_decks/c07/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.11,
+                "src": "media/short_decks/c07/s06.webp",
+                "depth": "media/short_decks/c07/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.73,
+                "src": "media/short_decks/c07/s07.webp",
+                "depth": "media/short_decks/c07/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.36,
+                "src": "media/short_decks/c07/s08.webp",
+                "depth": "media/short_decks/c07/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -964,10 +1389,63 @@
           "time": 67.56,
           "question": "Спектакль без импровизации: если все реплики известны заранее, не превращается ли человек в марионетку?",
           "anchor": "Вслушайтесь в эти слова: пепел памяти впереди и позади, а настоящего горения нет.",
-          "shortSrc": "media/shorts/circle_08.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 123.81,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c08/s01.webp",
+                "depth": "media/short_decks/c08/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.26,
+                "src": "media/short_decks/c08/s02.webp",
+                "depth": "media/short_decks/c08/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.52,
+                "src": "media/short_decks/c08/s03.webp",
+                "depth": "media/short_decks/c08/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.78,
+                "src": "media/short_decks/c08/s04.webp",
+                "depth": "media/short_decks/c08/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.03,
+                "src": "media/short_decks/c08/s05.webp",
+                "depth": "media/short_decks/c08/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 91.29,
+                "src": "media/short_decks/c08/s06.webp",
+                "depth": "media/short_decks/c08/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 107.55,
+                "src": "media/short_decks/c08/s07.webp",
+                "depth": "media/short_decks/c08/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c09_ch04_1",
@@ -975,10 +1453,69 @@
           "time": 206.3,
           "question": "Почему дочь, которой суждено умереть в 25 лет, кажется живой, а её мать — мёртвой при жизни?",
           "anchor": "Посмотрите на этот поразительный парадокс: дочь, которой суждено умереть молодой...",
-          "shortSrc": "media/shorts/circle_09.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 122.88,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c09/s01.webp",
+                "depth": "media/short_decks/c09/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.11,
+                "src": "media/short_decks/c09/s02.webp",
+                "depth": "media/short_decks/c09/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.22,
+                "src": "media/short_decks/c09/s03.webp",
+                "depth": "media/short_decks/c09/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.33,
+                "src": "media/short_decks/c09/s04.webp",
+                "depth": "media/short_decks/c09/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 66.44,
+                "src": "media/short_decks/c09/s05.webp",
+                "depth": "media/short_decks/c09/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 80.55,
+                "src": "media/short_decks/c09/s06.webp",
+                "depth": "media/short_decks/c09/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.66,
+                "src": "media/short_decks/c09/s07.webp",
+                "depth": "media/short_decks/c09/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 108.77,
+                "src": "media/short_decks/c09/s08.webp",
+                "depth": "media/short_decks/c09/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c10_ch04_2",
@@ -986,10 +1523,69 @@
           "time": 294.04,
           "question": "Почему Гэри уходит к другой: можно ли построить семью с человеком, который знает будущее?",
           "anchor": "Почему тёплый, живой брак распадается, и вообще — возможно ли строить семью...",
-          "shortSrc": "media/shorts/circle_10.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 119.44,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c10/s01.webp",
+                "depth": "media/short_decks/c10/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.68,
+                "src": "media/short_decks/c10/s02.webp",
+                "depth": "media/short_decks/c10/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 37.36,
+                "src": "media/short_decks/c10/s03.webp",
+                "depth": "media/short_decks/c10/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 51.04,
+                "src": "media/short_decks/c10/s04.webp",
+                "depth": "media/short_decks/c10/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.72,
+                "src": "media/short_decks/c10/s05.webp",
+                "depth": "media/short_decks/c10/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 78.4,
+                "src": "media/short_decks/c10/s06.webp",
+                "depth": "media/short_decks/c10/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 92.08,
+                "src": "media/short_decks/c10/s07.webp",
+                "depth": "media/short_decks/c10/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 105.76,
+                "src": "media/short_decks/c10/s08.webp",
+                "depth": "media/short_decks/c10/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1165,10 +1761,69 @@
           "time": 70.98,
           "question": "Имеет ли право человек, открывший в себе «дар», учить ему других — или это отнимает у них человеческую жизнь?",
           "anchor": "Здесь встаёт один из самых жёстких вопросов повести...",
-          "shortSrc": "media/shorts/circle_11.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 116.45,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c11/s01.webp",
+                "depth": "media/short_decks/c11/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.31,
+                "src": "media/short_decks/c11/s02.webp",
+                "depth": "media/short_decks/c11/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.61,
+                "src": "media/short_decks/c11/s03.webp",
+                "depth": "media/short_decks/c11/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.92,
+                "src": "media/short_decks/c11/s04.webp",
+                "depth": "media/short_decks/c11/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.23,
+                "src": "media/short_decks/c11/s05.webp",
+                "depth": "media/short_decks/c11/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 76.53,
+                "src": "media/short_decks/c11/s06.webp",
+                "depth": "media/short_decks/c11/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 89.84,
+                "src": "media/short_decks/c11/s07.webp",
+                "depth": "media/short_decks/c11/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 103.14,
+                "src": "media/short_decks/c11/s08.webp",
+                "depth": "media/short_decks/c11/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c12_ch05_1",
@@ -1176,10 +1831,63 @@
           "time": 155.94,
           "question": "Если ты уже знаешь, чем кончится сказка, зачем просить прочитать её вслух?",
           "anchor": "Эта реплика ребёнка бьёт сильнее всех формул Ферма.",
-          "shortSrc": "media/shorts/circle_12.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 110.29,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c12/s01.webp",
+                "depth": "media/short_decks/c12/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.33,
+                "src": "media/short_decks/c12/s02.webp",
+                "depth": "media/short_decks/c12/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 38.65,
+                "src": "media/short_decks/c12/s03.webp",
+                "depth": "media/short_decks/c12/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 52.98,
+                "src": "media/short_decks/c12/s04.webp",
+                "depth": "media/short_decks/c12/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.31,
+                "src": "media/short_decks/c12/s05.webp",
+                "depth": "media/short_decks/c12/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.64,
+                "src": "media/short_decks/c12/s06.webp",
+                "depth": "media/short_decks/c12/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 95.96,
+                "src": "media/short_decks/c12/s07.webp",
+                "depth": "media/short_decks/c12/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c13_ch05_2",
@@ -1187,10 +1895,63 @@
           "time": 232.18,
           "question": "«Да, это она. Она моя»: почему одна и та же фраза звучит в роддоме и в морге?",
           "anchor": "Одна и та же фраза звучит в роддоме и в морге.",
-          "shortSrc": "media/shorts/circle_13.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 111.8,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c13/s01.webp",
+                "depth": "media/short_decks/c13/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 24.54,
+                "src": "media/short_decks/c13/s02.webp",
+                "depth": "media/short_decks/c13/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 39.09,
+                "src": "media/short_decks/c13/s03.webp",
+                "depth": "media/short_decks/c13/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 53.63,
+                "src": "media/short_decks/c13/s04.webp",
+                "depth": "media/short_decks/c13/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 68.17,
+                "src": "media/short_decks/c13/s05.webp",
+                "depth": "media/short_decks/c13/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 82.71,
+                "src": "media/short_decks/c13/s06.webp",
+                "depth": "media/short_decks/c13/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 97.26,
+                "src": "media/short_decks/c13/s07.webp",
+                "depth": "media/short_decks/c13/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c14_ch05_3",
@@ -1198,10 +1959,75 @@
           "time": 304.48,
           "question": "Нужно ли вообще жить такую жизнь и говорить «Да», если всё заранее известно и ничего нельзя изменить?",
           "anchor": "Финальное «да» Луизы — это высшее согласие на жизнь или капитуляция...",
-          "shortSrc": "media/shorts/circle_14.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 128.01,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c14/s01.webp",
+                "depth": "media/short_decks/c14/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 23.11,
+                "src": "media/short_decks/c14/s02.webp",
+                "depth": "media/short_decks/c14/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 36.22,
+                "src": "media/short_decks/c14/s03.webp",
+                "depth": "media/short_decks/c14/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 49.34,
+                "src": "media/short_decks/c14/s04.webp",
+                "depth": "media/short_decks/c14/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 62.45,
+                "src": "media/short_decks/c14/s05.webp",
+                "depth": "media/short_decks/c14/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 75.56,
+                "src": "media/short_decks/c14/s06.webp",
+                "depth": "media/short_decks/c14/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 88.67,
+                "src": "media/short_decks/c14/s07.webp",
+                "depth": "media/short_decks/c14/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.79,
+                "src": "media/short_decks/c14/s08.webp",
+                "depth": "media/short_decks/c14/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 114.9,
+                "src": "media/short_decks/c14/s09.webp",
+                "depth": "media/short_decks/c14/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c15_ch05_4",
@@ -1209,10 +2035,57 @@
           "time": 331.52,
           "question": "Практика: как проверить свою «оптику времени» в обычной жизни?",
           "anchor": "А три конкретных упражнения, чтобы проверить собственную оптику времени...",
-          "shortSrc": "media/shorts/circle_15.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 117.21,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c15/s01.webp",
+                "depth": "media/short_decks/c15/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 27.87,
+                "src": "media/short_decks/c15/s02.webp",
+                "depth": "media/short_decks/c15/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 45.74,
+                "src": "media/short_decks/c15/s03.webp",
+                "depth": "media/short_decks/c15/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 63.6,
+                "src": "media/short_decks/c15/s04.webp",
+                "depth": "media/short_decks/c15/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 81.47,
+                "src": "media/short_decks/c15/s05.webp",
+                "depth": "media/short_decks/c15/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.34,
+                "src": "media/short_decks/c15/s06.webp",
+                "depth": "media/short_decks/c15/s06_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
@@ -1383,10 +2256,63 @@
           "time": 61.68,
           "question": "Почему повесть пугает не в момент прилёта пришельцев, а когда её закрываешь?",
           "anchor": "Почему мысль о том, что другой способ мышления способен сделать нас...",
-          "shortSrc": "media/shorts/circle_16.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 138.14,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c16/s01.webp",
+                "depth": "media/short_decks/c16/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 28.31,
+                "src": "media/short_decks/c16/s02.webp",
+                "depth": "media/short_decks/c16/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 46.61,
+                "src": "media/short_decks/c16/s03.webp",
+                "depth": "media/short_decks/c16/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 64.92,
+                "src": "media/short_decks/c16/s04.webp",
+                "depth": "media/short_decks/c16/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 83.22,
+                "src": "media/short_decks/c16/s05.webp",
+                "depth": "media/short_decks/c16/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 101.53,
+                "src": "media/short_decks/c16/s06.webp",
+                "depth": "media/short_decks/c16/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 119.83,
+                "src": "media/short_decks/c16/s07.webp",
+                "depth": "media/short_decks/c16/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c17_ch06_1",
@@ -1394,10 +2320,63 @@
           "time": 128.36,
           "question": "Зачем в трагической повести столько тонкого юмора — и как работает связка «подушка горя + волны радости»?",
           "anchor": "Зачем трагической повести столько тонкого юмора — и почему в собственной памяти...",
-          "shortSrc": "media/shorts/circle_17.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 128.64,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c17/s01.webp",
+                "depth": "media/short_decks/c17/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.95,
+                "src": "media/short_decks/c17/s02.webp",
+                "depth": "media/short_decks/c17/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 43.9,
+                "src": "media/short_decks/c17/s03.webp",
+                "depth": "media/short_decks/c17/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 60.85,
+                "src": "media/short_decks/c17/s04.webp",
+                "depth": "media/short_decks/c17/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 77.79,
+                "src": "media/short_decks/c17/s05.webp",
+                "depth": "media/short_decks/c17/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 94.74,
+                "src": "media/short_decks/c17/s06.webp",
+                "depth": "media/short_decks/c17/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 111.69,
+                "src": "media/short_decks/c17/s07.webp",
+                "depth": "media/short_decks/c17/s07_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c18_ch06_2",
@@ -1405,10 +2384,75 @@
           "time": 185.22,
           "question": "Как лингвистика, физика и математика отключают защиту читателя?",
           "anchor": "Как именно «сухая наука» отключает эмоциональную броню читателя...",
-          "shortSrc": "media/shorts/circle_18.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 124.88,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c18/s01.webp",
+                "depth": "media/short_decks/c18/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 22.76,
+                "src": "media/short_decks/c18/s02.webp",
+                "depth": "media/short_decks/c18/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 35.53,
+                "src": "media/short_decks/c18/s03.webp",
+                "depth": "media/short_decks/c18/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 48.29,
+                "src": "media/short_decks/c18/s04.webp",
+                "depth": "media/short_decks/c18/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 61.06,
+                "src": "media/short_decks/c18/s05.webp",
+                "depth": "media/short_decks/c18/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 73.82,
+                "src": "media/short_decks/c18/s06.webp",
+                "depth": "media/short_decks/c18/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 86.59,
+                "src": "media/short_decks/c18/s07.webp",
+                "depth": "media/short_decks/c18/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 99.35,
+                "src": "media/short_decks/c18/s08.webp",
+                "depth": "media/short_decks/c18/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 112.12,
+                "src": "media/short_decks/c18/s09.webp",
+                "depth": "media/short_decks/c18/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c19_ch06_3",
@@ -1416,10 +2460,69 @@
           "time": 287.62,
           "question": "«Ты будешь…»: что общего у Теда Чана и рассказа Ирины Денежкиной «Ты и я»?",
           "anchor": "Что делает формулу «ты будешь» из уст того, кто уже вне времени...",
-          "shortSrc": "media/shorts/circle_19.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 138.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c19/s01.webp",
+                "depth": "media/short_decks/c19/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 26.05,
+                "src": "media/short_decks/c19/s02.webp",
+                "depth": "media/short_decks/c19/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 42.09,
+                "src": "media/short_decks/c19/s03.webp",
+                "depth": "media/short_decks/c19/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 58.14,
+                "src": "media/short_decks/c19/s04.webp",
+                "depth": "media/short_decks/c19/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 74.19,
+                "src": "media/short_decks/c19/s05.webp",
+                "depth": "media/short_decks/c19/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.23,
+                "src": "media/short_decks/c19/s06.webp",
+                "depth": "media/short_decks/c19/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 106.28,
+                "src": "media/short_decks/c19/s07.webp",
+                "depth": "media/short_decks/c19/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 122.32,
+                "src": "media/short_decks/c19/s08.webp",
+                "depth": "media/short_decks/c19/s08_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         },
         {
           "id": "q_c20_ch06_4",
@@ -1427,10 +2530,75 @@
           "time": 352.64,
           "question": "Почему фильм «Прибытие» (2016) побоялся оставить повесть такой, какая она есть?",
           "anchor": "Почему талантливая экранизация побоялась оставить дар Луизы бесполезным...",
-          "shortSrc": "media/shorts/circle_20.mp4",
+          "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 113.68,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 10.0,
+                "src": "media/short_decks/c20/s01.webp",
+                "depth": "media/short_decks/c20/s01_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 21.52,
+                "src": "media/short_decks/c20/s02.webp",
+                "depth": "media/short_decks/c20/s02_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 33.04,
+                "src": "media/short_decks/c20/s03.webp",
+                "depth": "media/short_decks/c20/s03_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 44.56,
+                "src": "media/short_decks/c20/s04.webp",
+                "depth": "media/short_decks/c20/s04_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 56.08,
+                "src": "media/short_decks/c20/s05.webp",
+                "depth": "media/short_decks/c20/s05_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 67.6,
+                "src": "media/short_decks/c20/s06.webp",
+                "depth": "media/short_decks/c20/s06_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 79.12,
+                "src": "media/short_decks/c20/s07.webp",
+                "depth": "media/short_decks/c20/s07_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 90.64,
+                "src": "media/short_decks/c20/s08.webp",
+                "depth": "media/short_decks/c20/s08_d.webp",
+                "parallax": true
+              },
+              {
+                "t": 102.16,
+                "src": "media/short_decks/c20/s09.webp",
+                "depth": "media/short_decks/c20/s09_d.webp",
+                "parallax": true
+              }
+            ]
+          }
         }
       ],
       "circles": []
